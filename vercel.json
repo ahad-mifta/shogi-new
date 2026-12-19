@@ -1,0 +1,25 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "authority.shogisystems.com"
+        }
+      ],
+      "destination": "/shogi-sign-in-password-v2.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "overview.shogisystems.com"
+        }
+      ],
+      "destination": "/shogi-investor-page-v19.html"
+    }
+  ]
+}
