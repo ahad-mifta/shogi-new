@@ -1,3 +1,4 @@
+import { next } from "@vercel/functions";
 import { isValidSessionToken, SESSION_COOKIE } from "./lib/session.mjs";
 
 function getCookie(request, name) {
